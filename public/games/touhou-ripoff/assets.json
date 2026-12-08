@@ -1,0 +1,683 @@
+{
+  "backdrops": [
+    {
+      "name": "backdrop1",
+      "asset": "6c07fbcaed0645957687206f81b522c8.svg",
+      "centerX": 246.5,
+      "centerY": 185,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "backdrop2",
+      "asset": "b5a6f3be2e2533a056174f591a3c12c6.svg",
+      "centerX": 246.5,
+      "centerY": 185,
+      "bitmapResolution": 1
+    }
+  ],
+  "targets": [
+    {
+      "name": "Player",
+      "x": -35,
+      "y": 90,
+      "size": 70,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "Reimu",
+          "asset": "be240196f0dc3f626ad222946204e040.png",
+          "centerX": 29,
+          "centerY": 45,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Marisa",
+          "asset": "14676df9f63684bfc8de55612b4d905d.png",
+          "centerX": 26,
+          "centerY": 44,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Sakuya",
+          "asset": "sakuya-player.png",
+          "centerX": 23,
+          "centerY": 46,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Youmu",
+          "asset": "youmu-player.png",
+          "centerX": 26,
+          "centerY": 41,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "PlayerAbilties",
+      "x": -15,
+      "y": 105,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "ReimuProjectile",
+          "asset": "1c7daa54bab9434d69ce9798078be822.png",
+          "centerX": 7,
+          "centerY": 12,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "ReimuBomb",
+          "asset": "54816b4bd8c8bd80eb05ad48e425986d.png",
+          "centerX": 12,
+          "centerY": 12,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "MarisaProjectile",
+          "asset": "349f5dc903bd0add0a264c251a301236.png",
+          "centerX": 7,
+          "centerY": 12,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "MarisaHoming",
+          "asset": "a1cc1a18765f128dee2b3488a52033e3.png",
+          "centerX": 14,
+          "centerY": 14,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "KnifeProjectile",
+          "asset": "knife.svg",
+          "centerX": 13.5,
+          "centerY": 5,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Youmu Konpaku",
+          "asset": "youmu-projectile.png",
+          "centerX": 13,
+          "centerY": 15,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "GUI",
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "GUI",
+          "asset": "418dcd7f5de1f788180aef42f2f7d7e0.svg",
+          "centerX": 252.5,
+          "centerY": 203.5,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "x": 36,
+      "y": 28,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "costume1",
+          "asset": "576aeb8905e0b5685794e01ca28d417a.svg",
+          "centerX": 0,
+          "centerY": 0,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "PlayerHealth",
+      "x": 76,
+      "y": 139,
+      "size": 100,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "Max",
+          "asset": "cf2592a9151e8eea1c84dae8c0848474.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "2/3",
+          "asset": "53a06e87f01644317ea6477450dc30af.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "1/3",
+          "asset": "8655f4935f421eeb0b75f6275c083e7a.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "0/3",
+          "asset": "57213d94b5021f8803009d82c6d5b21a.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Max(Lunatic)",
+          "asset": "cfa23262e1b4a205f74e7394da9e4b26.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "1/2",
+          "asset": "42041e77f40d3a7cec85b06c55eac65c.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "0/2",
+          "asset": "b93060bfc68ea132a3a305e1d72e10b9.png",
+          "centerX": 53,
+          "centerY": 21,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "txt",
+      "x": 77,
+      "y": 115,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "costume1",
+          "asset": "07b9837fe31a71a2d6b80c121c4a0818.svg",
+          "centerX": 2.598739056967446,
+          "centerY": 2.1050362388234305,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "AttackVFX",
+      "x": -155,
+      "y": 135,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Spirit Bomb Explosion",
+          "asset": "909ada378d10210d6c29c4fe0ef0b6bb.svg",
+          "centerX": 20.187348356623573,
+          "centerY": 19.8077586988789,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "FestiveSnow",
+      "x": 28.925700840021143,
+      "y": 62.748137075063454,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "snow",
+          "asset": "b7b8c651202654d828ad515c35529f39.png",
+          "centerX": 5,
+          "centerY": 5,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "MovementButton",
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "ArrowKeys",
+          "asset": "c4bcc5c64502756d775d84aca309958b.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.681247120822576,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "WASD",
+          "asset": "wasd.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Mouse",
+          "asset": "3823a71c6b42f7a75f44fa0ded52d42f.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "CharacterButton",
+      "x": 0,
+      "y": -30,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Reimu",
+          "asset": "10d4dfe546ced39be5ad76fbc8deb00b.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Marisa",
+          "asset": "f137ee13869decd78ae161a0352d7a15.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450001525878918,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Sakuya",
+          "asset": "sakuya-button.svg",
+          "centerX": 71,
+          "centerY": 15.5,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Youmu",
+          "asset": "youmu-button.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "DifficultyButton",
+      "x": 0,
+      "y": -60,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Easy",
+          "asset": "a890e60b05af842c68a80b5a51d48a34.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Normal",
+          "asset": "89cec6e15e4d56f7416bad94099b4b18.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Hard",
+          "asset": "95ccd625848272801941f8493db4cc32.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Lunatic",
+          "asset": "89cf3cabe54c1831e1bdba1004104d40.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "Start",
+      "x": 0,
+      "y": -130,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Start",
+          "asset": "0c3ad2d80fe426edb6e1f645bc66cd94.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "BossButton",
+      "x": 0,
+      "y": -90,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Tutorial Boss",
+          "asset": "1aeada6b1708e0d34f50af83454f8697.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        },
+        {
+          "name": "Flandre Scarlet",
+          "asset": "08e5def143c3edebace54cd078ad93b7.svg",
+          "centerX": 71.01538842852116,
+          "centerY": 15.450000762939453,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "Boss",
+      "x": -175,
+      "y": 135,
+      "size": 100,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "Tutorial",
+          "asset": "2bd65016ed4fddd2ca499801dce9a6cc.png",
+          "centerX": 34,
+          "centerY": 42,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "ScarletIdle",
+          "asset": "30c47aa195c0b512d1bc0ca50e233f22.png",
+          "centerX": 17,
+          "centerY": 32,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "Portrait",
+      "x": 146,
+      "y": -42,
+      "size": 60,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "Hakurei Reimu",
+          "asset": "4f410fff70e03318732c6676968b0065.png",
+          "centerX": 268,
+          "centerY": 360,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Marisa Kirisame",
+          "asset": "a509c82065cc3af3622065dd05a3da4f.png",
+          "centerX": 284,
+          "centerY": 356,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Sakuya",
+          "asset": "sakuya-portrait.png",
+          "centerX": 263,
+          "centerY": 333,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Youmu",
+          "asset": "youmu-portrait.png",
+          "centerX": 200,
+          "centerY": 275,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "Boss Projectiles",
+      "x": -175,
+      "y": -15,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "TBoss-Projectile",
+          "asset": "b20ae4a83cb2c8ccb1037204d197cf96.png",
+          "centerX": 5,
+          "centerY": 10,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Tboss-Homing",
+          "asset": "5a4651ea07a763ca5b206ef88c4e3a7e.png",
+          "centerX": 18,
+          "centerY": 18,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Tboss-Strike",
+          "asset": "28558458c32a204d9ef7d3fe9e45d836.png",
+          "centerX": 28,
+          "centerY": 27,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "BossPhaseTransition",
+      "x": 36,
+      "y": 28,
+      "size": 100,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "costume1",
+          "asset": "3a9d64f7b6d115e6ecc842404cc25c83.svg",
+          "centerX": 90.57920747464459,
+          "centerY": 56.408450704225146,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "PlayerHitbox",
+      "x": -35,
+      "y": 90,
+      "size": 100,
+      "visible": true,
+      "costumes": [
+        {
+          "name": "Reimu",
+          "asset": "c03f0227f1499dfad377973ff9c709f5.png",
+          "centerX": 2,
+          "centerY": 2,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "Every1Else",
+          "asset": "7fd7c309d014f6f8ec24605b51004b2e.png",
+          "centerX": 3,
+          "centerY": 3,
+          "bitmapResolution": 2
+        }
+      ]
+    },
+    {
+      "name": "PowerPickup",
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "Power",
+          "asset": "touhou-power.svg",
+          "centerX": 5.43894,
+          "centerY": 5.42063,
+          "bitmapResolution": 1
+        }
+      ]
+    },
+    {
+      "name": "ScarletWings",
+      "x": -85,
+      "y": 140,
+      "size": 150,
+      "visible": false,
+      "costumes": [
+        {
+          "name": "1",
+          "asset": "92454118c3503dd2c64e05a168da7cea.png",
+          "centerX": 49,
+          "centerY": 0,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "2",
+          "asset": "9c388c09e6dcca855f359bf76cb44a7b.png",
+          "centerX": 51,
+          "centerY": 0,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "3",
+          "asset": "f4111239e994f7f4f6e01d8974b09f98.png",
+          "centerX": 51,
+          "centerY": 6,
+          "bitmapResolution": 2
+        },
+        {
+          "name": "4",
+          "asset": "bb7e7833f2b5d274eb74d07da78969f7.png",
+          "centerX": 49,
+          "centerY": 12,
+          "bitmapResolution": 2
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "Player-X": -35,
+    "Player-Y": 90,
+    "Lives": "3",
+    "W": "Off",
+    "S": "Off",
+    "ProjectileType": "Normal",
+    "Charge": 81,
+    "SB-X": -155,
+    "SB-Y": 135,
+    "VFX Mode": "0",
+    "MovementMode": "ArrowKeys",
+    "Difficulty": "Easy",
+    "GameStarted": "True",
+    "BossPosition": 1,
+    "Iframes": "Off",
+    "BossHealth": 1455,
+    "Boss": "TutorialBoss",
+    "Graze": 21,
+    "Debug-BossAttack": "LaserBeam",
+    "BossAttack": 1,
+    "BossPhase": "2",
+    "BossProjectileType": 0,
+    "BossMaxHP": "3000",
+    "Cleanse": "Off",
+    "Character": "Reimu",
+    "flanshow": 0,
+    "BossX": -175,
+    "BossY": 135,
+    "WingClone#": "1",
+    "original": "0"
+  },
+  "monitors": [
+    {
+      "id": "dx+x?%n[H%%6eCyF@Hkh",
+      "mode": "large",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "Charge"
+      },
+      "spriteName": null,
+      "value": 81,
+      "width": 0,
+      "height": 0,
+      "x": 289,
+      "y": 54,
+      "visible": true,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "PF;df2GLgqh7b+(NLw-J",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "BossHealth"
+      },
+      "spriteName": null,
+      "value": 1455,
+      "width": 0,
+      "height": 0,
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "i!Cj/y6m-nTB-s3/RsuY",
+      "mode": "large",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "Graze"
+      },
+      "spriteName": null,
+      "value": 21,
+      "width": 0,
+      "height": 0,
+      "x": 288,
+      "y": 82,
+      "visible": true,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "O{L80{)A%3`.)$2et#[N",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "Character"
+      },
+      "spriteName": null,
+      "value": "Reimu",
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 29,
+      "visible": true,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Touhou Death Sound Effect.mp2",
+      "asset": "57d9244f273360e469899cb7f8479aeb.wav"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "backdrops": [
+    {
+      "name": "backdrop1",
+      "asset": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+      "centerX": 240,
+      "centerY": 180,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "backdrop2",
+      "asset": "ab9e5353565ff93bd36a3035ff705614.svg",
+      "centerX": 338.1990554822034,
+      "centerY": 277.2964857844544,
+      "bitmapResolution": 1
+    }
+  ],
+  "fumos": [
+    {
+      "name": "Reisen",
+      "asset": "f25685098da5bf86b55342f04ee993eb.svg",
+      "centerX": 31.354237137363867,
+      "centerY": 49.99581548197892,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Tewi",
+      "asset": "8b800a9f7cbb71b8e7efd854fae72cfc.svg",
+      "centerX": 40.00013999999999,
+      "centerY": 60.32808,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Eirin",
+      "asset": "216aae063cdc319a0b7a2354a8bfe985.svg",
+      "centerX": 54.99962500000001,
+      "centerY": 54.99962500000001,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Kaguya",
+      "asset": "c31c69d62022929bffa2e3f5e670237b.svg",
+      "centerX": 56.50038000000001,
+      "centerY": 62.86662,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Mokou",
+      "asset": "f5c8c6d5997135461a15a5ff349ade78.svg",
+      "centerX": 55.49962500000001,
+      "centerY": 55.49962500000001,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Reimu",
+      "asset": "bdf19520e201a7f325ee50caf77eca8c.svg",
+      "centerX": 62.99844148300005,
+      "centerY": 62.99939471220006,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Cirno",
+      "asset": "6c16130a911457c1c4ae8af6b094851d.svg",
+      "centerX": 65.000120503,
+      "centerY": 86.91342183419998,
+      "bitmapResolution": 1
+    },
+    {
+      "name": "Yuyuko",
+      "asset": "eefcb6a1157d3f1b120220e4b5d363a2.svg",
+      "centerX": 55.749750000000006,
+      "centerY": 66.89970000000004,
+      "bitmapResolution": 1
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Squeaky Toy",
+      "asset": "09d36c3c7531a0a1224437f3994bad40.wav"
+    }
+  ]
+}

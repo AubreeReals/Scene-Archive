@@ -1,0 +1,64 @@
+{
+  "backdrops": [
+    {
+      "name": "backdrop2",
+      "asset": "backdrop2.svg",
+      "centerX": 252.99999389648437,
+      "centerY": 191.20000610351562
+    },
+    {
+      "name": "Thumbnail",
+      "asset": "thumbnail.svg",
+      "centerX": 234.04998889648436,
+      "centerY": 197.70001000000005
+    }
+  ],
+  "sprites": [
+    {
+      "name": "Scratch Cat",
+      "asset": "scratch-cat.svg",
+      "x": 0,
+      "y": 0,
+      "centerX": 48,
+      "centerY": 50
+    },
+    {
+      "name": "in memorium",
+      "asset": "in-memorium.svg",
+      "x": 0,
+      "y": 0,
+      "centerX": 47.678985050489445,
+      "centerY": 49.499230353205405
+    },
+    {
+      "name": "one in:",
+      "asset": "one-in-label.svg",
+      "x": -30,
+      "y": 70,
+      "centerX": 32.709991455078125,
+      "centerY": 15.681250762939442
+    },
+    {
+      "name": "in memorium label",
+      "asset": "in-memorium-label.svg",
+      "x": -44,
+      "y": 70,
+      "centerX": 54.53998565673828,
+      "centerY": 15.681251525878878
+    }
+  ],
+  "sounds": [
+    {
+      "name": "memorium",
+      "asset": "memorium-music.mp3"
+    },
+    {
+      "name": "cheer",
+      "asset": "cheer.wav"
+    }
+  ],
+  "variableMonitor": {
+    "x": 252,
+    "y": 99
+  }
+}
