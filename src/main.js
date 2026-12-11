@@ -4,6 +4,7 @@ import { createLobotomyPvp } from './lobotomy-pvp.js';
 import { createPlatformer } from './platformer.js';
 import { createRngEngine } from './rng-engine.js';
 import { createTouhouRipoff } from './touhou-ripoff.js';
+import { createWebdriverTorso } from './webdriver-torso.js';
 
 const games = [
   {
@@ -51,6 +52,15 @@ const games = [
     project: './games/lobotomy-pvp.sb3',
     assets: './games/lobotomy-pvp/assets.json',
     runtime: 'lobotomy-pvp',
+  },
+  {
+    id: 'webdriver-torso',
+    title: 'Webdriver Torso',
+    genre: 'Animation',
+    description: 'A quick Scratch animation with shifting squares and randomized sound.',
+    project: './games/webdriver-torso.sb3',
+    assets: './games/webdriver-torso/assets.json',
+    runtime: 'webdriver-torso',
   },
 ];
 
@@ -161,7 +171,9 @@ function renderGame(game) {
             ? 'Fumo Fumo Touhou sandbox. Click fumos to squish them, drag them after the swarm starts, use the left and right arrow keys to change their costumes, and press E to randomize clone costumes.'
             : game.runtime === 'lobotomy-pvp'
               ? 'Lobotomy PVP. Choose a mode and fighters, then start the match. Player 1 uses A, D, W, and S. Player 2 uses the arrow keys when set to Human.'
-              : `${game.title}. Use the arrow keys to play.`}"></canvas>
+              : game.runtime === 'webdriver-torso'
+                ? 'Webdriver Torso. Watch the squares move and change.'
+                : `${game.title}. Use the arrow keys to play.`}"></canvas>
       </div>
       <div class="game-controls">
         <p id="game-status" role="status">Loading game…</p>
@@ -179,7 +191,9 @@ function renderGame(game) {
             ? 'Click a fumo to squish it. Drag fumos once they become draggable, after 10 seconds. Left/right arrows change every fumo’s costume; press E to make clones shuffle costumes and squeak. The swarm begins automatically after 10 seconds.'
             : game.runtime === 'lobotomy-pvp'
               ? 'Choose a mode and fighters with the mouse, then select Start Match. Player 1: A/D move, W jump, hold/release S to attack. Player 2: ←/→ move, ↑ jump, hold/release ↓ to attack. Choose NPC or Human above the game; press R to return to the menu.'
-              : '← / → move, ↑ jump, ↓ crouch, H show/hide hitbox, R restart.'}</p>
+              : game.runtime === 'webdriver-torso'
+                ? 'No controls. The animation runs automatically.'
+                : '← / → move, ↑ jump, ↓ crouch, H show/hide hitbox, R restart.'}</p>
     </section>
   `);
   document.title = `${game.title} — Scene archive`;
@@ -198,7 +212,9 @@ function renderGame(game) {
         ? createFumoFumo
         : game.runtime === 'lobotomy-pvp'
           ? createLobotomyPvp
-          : createPlatformer;
+          : game.runtime === 'webdriver-torso'
+            ? createWebdriverTorso
+            : createPlatformer;
 
   const runtimeOptions = game.runtime === 'lobotomy-pvp'
     ? { npcMode: playerTwoControl.value === 'npc' }
@@ -228,7 +244,9 @@ function renderGame(game) {
           ? 'Click a fumo to squish it. The clone swarm starts after 10 seconds.'
           : game.runtime === 'lobotomy-pvp'
             ? 'Choose a mode and fighters, then select Start Match.'
-            : 'Ready. Start when you’re ready.';
+            : game.runtime === 'webdriver-torso'
+              ? 'The animation is running.'
+              : 'Ready. Start when you’re ready.';
     if (startButton) startButton.disabled = false;
     restartButton.disabled = false;
     if (playerTwoControl) {

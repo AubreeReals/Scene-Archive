@@ -1,0 +1,111 @@
+{
+  "backdrop": {
+    "asset": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+    "centerX": 240,
+    "centerY": 180
+  },
+  "square1": {
+    "initial": {
+      "x": 190,
+      "y": 31,
+      "size": 86,
+      "costumeIndex": 2
+    },
+    "costumes": [
+      {
+        "asset": "1ff2379619ceeeb3b624f92b991bd289.svg",
+        "centerX": 56.434075,
+        "centerY": 13.961045
+      },
+      {
+        "asset": "379b81a31d075dbfdf11eba05b1f2deb.svg",
+        "centerX": 22.21969,
+        "centerY": 52.10812
+      },
+      {
+        "asset": "363607ce0ffbc520167ae4e9b8f6c14b.svg",
+        "centerX": 57.810515,
+        "centerY": 32.64131
+      },
+      {
+        "asset": "4e09a4aef954cc93c38646a9fa23a435.svg",
+        "centerX": 88.591295,
+        "centerY": 4.093035
+      },
+      {
+        "asset": "3c285335184e759b17755f75130c01c5.svg",
+        "centerX": 65.315315,
+        "centerY": 45.795795
+      },
+      {
+        "asset": "d1bf128ec05c79aeb58db44750287ffa.svg",
+        "centerX": 14.264265,
+        "centerY": 82.582585
+      },
+      {
+        "asset": "9f4de8e07ec73c4c1000bda9b4c64366.svg",
+        "centerX": 106.606605,
+        "centerY": 28.52853
+      }
+    ]
+  },
+  "square2": {
+    "initial": {
+      "x": 67,
+      "y": 56,
+      "size": 96,
+      "costumeIndex": 4
+    },
+    "costumes": [
+      {
+        "asset": "59a1c7ecd7cc7acec5b3a7618628b69e.svg",
+        "centerX": 56.434075,
+        "centerY": 13.961045
+      },
+      {
+        "asset": "24b7626d3d62c045fd3de4555f8c8654.svg",
+        "centerX": 22.21969,
+        "centerY": 52.10812
+      },
+      {
+        "asset": "b29ceae05a34f9de3648090ac8164772.svg",
+        "centerX": 57.810515,
+        "centerY": 32.64131
+      },
+      {
+        "asset": "ac7b70437f754a8e3a02b6c5a2a6605c.svg",
+        "centerX": 88.591295,
+        "centerY": 4.093035
+      },
+      {
+        "asset": "13f6feb3960ceea11810c0ed33253ede.svg",
+        "centerX": 65.315315,
+        "centerY": 45.795795
+      },
+      {
+        "asset": "a87464e30a46ff7df511ad6bc59dc1a7.svg",
+        "centerX": 14.264265,
+        "centerY": 82.582585
+      },
+      {
+        "asset": "7300f24e7bea9221a0ae13e33fcaf449.svg",
+        "centerX": 106.606605,
+        "centerY": 28.52853
+      }
+    ]
+  },
+  "aqua": {
+    "asset": "1a33fcce067a43da7ac57d99d10f1b31.svg",
+    "centerX": 39.75,
+    "centerY": 61.75,
+    "x": -196,
+    "y": -212
+  },
+  "sound": {
+    "asset": "01f5372ddac43001a2db4c82d71f37bb.wav"
+  },
+  "variableMonitor": {
+    "x": 142,
+    "y": 332
+  }
+}
